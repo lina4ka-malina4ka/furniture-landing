@@ -625,6 +625,7 @@
   color: #808080;
   width: 222px;
   height: 90px;
+  cursor: pointer;
 }
 
 .product-btn:checked + .product-btn-label {
